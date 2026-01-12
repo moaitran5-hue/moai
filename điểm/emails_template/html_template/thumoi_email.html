@@ -1,0 +1,128 @@
+
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <title>Thư mời tham gia sự kiện</title>
+    <style>
+        body {
+            background: #f3f1ec;
+            font-family: "Times New Roman", serif;
+            padding: 40px;
+        }
+
+        .invite-wrapper {
+            width: 800px;
+            margin: auto;
+            background: #faf6ee;
+            padding: 40px;
+            position: relative;
+            border: 2px solid #d4b26a;
+        }
+
+        /* viền trang trí bên trong */
+        .invite-wrapper::before,
+        .invite-wrapper::after {
+            content: "";
+            position: absolute;
+            inset: 15px;
+            border: 1px solid #d4b26a;
+            pointer-events: none;
+        }
+
+        .header {
+            text-align: center;
+            margin-bottom: 30px;
+        }
+
+        .header h1 {
+            font-size: 28px;
+            margin: 0;
+            letter-spacing: 2px;
+        }
+
+        .divider {
+            width: 120px;
+            height: 2px;
+            background: #d4b26a;
+            margin: 15px auto;
+        }
+
+        .content {
+            text-align: center;
+            font-size: 17px;
+            line-height: 1.8;
+        }
+
+        .event-title {
+            font-weight: bold;
+            font-size: 19px;
+            margin: 15px 0;
+            text-transform: uppercase;
+        }
+
+        .time-box {
+            display: inline-block;
+            padding: 8px 20px;
+            border: 1px solid #d4b26a;
+            margin: 20px 0;
+            font-weight: bold;
+        }
+
+        .location {
+            margin-top: 15px;
+        }
+
+        .footer {
+            margin-top: 40px;
+            font-size: 15px;
+            display: flex;
+            justify-content: flex-end;
+        }
+    </style>
+</head>
+<body>
+
+<div class="invite-wrapper">
+
+    <div class="header">
+        <h1>THƯ MỜI<br>THAM GIA SỰ KIỆN</h1>
+        <div class="divider"></div>
+    </div>
+
+    <div class="content">
+        <p>
+            Trân trọng kính mời quý phụ huynh và các em học sinh đến tham dự
+        </p>
+
+        <div class="event-title">
+            LỄ KHAI MẠC GIẢI BÓNG CẤP TRƯỜNG<br>
+            TH–THCS–THPT NAM SÀI GÒN
+        </div>
+
+        <div class="time-box">
+            8.00 &nbsp;&nbsp;•&nbsp;&nbsp; 10.10.2025
+        </div>
+
+        <div class="location">
+            <p><strong>Địa điểm:</strong></p>
+            <p>
+                Hội trường tầng 2 Trường Nam Sài Gòn<br>
+                Nguyễn Lương Bằng, Khu đô thị Phú Mỹ Hưng,<br>
+                Quận 7, Thành phố Hồ Chí Minh, Việt Nam
+            </p>
+        </div>
+    </div>
+
+    <div class="footer">
+        <div>
+            Xác nhận tham gia sự kiện với<br>
+            <strong>Mrs Cường – 0123456789</strong>
+        </div>
+    </div>
+
+</div>
+
+</body>
+</html>
+

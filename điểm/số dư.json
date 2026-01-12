@@ -1,0 +1,17 @@
+[
+  {
+    "email": "hngo0131@gmail.com",
+    "customer_name": "Ngô Văn Hưng",
+    "account_number": "**** 9012",
+    "transactions": [
+      {
+        "transaction_id": "TXN001",
+        "transaction_type": "Chuyển khoản",
+        "amount": "-1.000.000.000 VND",
+        "balance": "19.000.000.000 VND",
+        "transaction_time": "14/12/2025 14:30",
+        "description": "Chuyển tiền cho Trần Uy"
+      }
+    ]
+  }
+]

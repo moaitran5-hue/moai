@@ -1,0 +1,47 @@
+[
+    {
+        "email": "moaitran5@gmail.com",
+        "student_name": "Trần Uy",
+        "class_name": "10a2",
+        "semester": "Cuối kì 1",
+        "teacher_name": "Mao",
+        "report_date": "6/12/2025",
+        "school_name": "THPT Nam Sài Gòn",
+        "school_address": "Nguyễn Lương Bằng, Khu đô thị Phú Mỹ Hưng, Quận 7, Thành phố Hồ Chí Minh, Việt Nam",
+        "grades": [
+        {
+            "subject": "Toán",
+            "mid_term": 8.5,
+            "final": 9.0,
+            "average": 8.75,
+            "comment": "Học tốt, làm bài cẩn thận"
+        },
+        {
+            "subject": "Văn",
+            "mid_term":"7" ,
+            "final":"7" ,
+            "average":"7" ,
+            "comment": "Học tốt, làm bài cẩn thận"
+        },
+        {
+        "subject": "Anh",
+        "mid_term":"8" ,
+        "final": "8",
+        "average": "8",
+        "comment": "Học tốt, làm bài cẩn thận"
+        },
+        {
+            "subject": "Vật lý",
+            "mid_term":"7.5" ,
+            "final": "8",
+            "average": "7.75",
+            "comment": "Học tốt, làm bài cẩn thận"
+        }
+    ],
+    "gpa":"7,875" ,
+    "details_link": "https://thptnamsaigon.hcm.edu.vn/homegd3",
+    "advice": "Em cứ tiếp tục phát huy",
+    "google_maps_link": "https://maps.app.goo.gl/LVsW1yATh2QXxZ6U7"
+    }
+
+]

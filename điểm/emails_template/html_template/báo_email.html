@@ -1,0 +1,128 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Newsletter</title>
+</head>
+
+
+<body style="margin:0; padding:0; background:#f1f5f9;">
+<table width="100%" cellpadding="0" cellspacing="0">
+<tr>
+<td align="center" style="padding:40px 0;">
+
+
+<!-- MAIN -->
+<table width="720" cellpadding="0" cellspacing="0"
+style="background:#ffffff; border-radius:18px; overflow:hidden; font-family:Arial, Helvetica, sans-serif;">
+
+
+<!-- HEADER -->
+<tr>
+<td style="
+  background:linear-gradient(135deg,#dc2626,#b91c1c);
+  padding:35px;
+  color:white;
+">
+  <h1 style="margin:0;">📰 BẢN TIN TỔNG HỢP</h1>
+  <p style="margin-top:8px;">
+    Nguồn tổng hợp: VnExpress • {{ date }}
+  </p>
+</td>
+</tr>
+
+
+<!-- CATEGORY -->
+<tr>
+<td style="padding:20px 35px; background:#fef2f2;">
+  <b>Chuyên mục:</b> {{ category }}
+</td>
+</tr>
+
+
+<!-- TOP NEWS -->
+<tr>
+<td style="padding:35px;">
+  <h2>🔥 Tin nổi bật</h2>
+
+
+  <div style="
+    padding:25px;
+    background:#fff7ed;
+    border-left:6px solid #f97316;
+    margin-top:15px;
+  ">
+    <h3 style="margin-top:0;">{{ top_news.title }}</h3>
+    <p>{{ top_news.summary }}</p>
+    <a href="{{ top_news.link }}" style="color:#dc2626; font-weight:bold;">
+      👉 Đọc chi tiết
+    </a>
+  </div>
+</td>
+</tr>
+
+
+<!-- NEWS LIST -->
+<tr>
+<td style="padding:0 35px 35px;">
+  <h2>🗞 Tin đáng chú ý</h2>
+
+
+  <table width="100%" style="margin-top:15px;">
+  {% for news in news_list %}
+    <tr>
+      <td style="padding:18px; border-bottom:1px solid #e5e7eb;">
+        <h4 style="margin:0;">{{ news.title }}</h4>
+        <p style="margin:8px 0;">{{ news.summary }}</p>
+        <a href="{{ news.link }}" style="color:#2563eb;">
+          Xem thêm →
+        </a>
+      </td>
+    </tr>
+  {% endfor %}
+  </table>
+</td>
+</tr>
+
+
+<!-- CTA -->
+<tr>
+<td style="padding:30px; text-align:center;">
+  <a href="https://vnexpress.net" style="
+    background:#dc2626;
+    color:white;
+    padding:16px 40px;
+    border-radius:12px;
+    text-decoration:none;
+    font-weight:bold;
+  ">
+    🌐 XEM THÊM TIN MỚI
+  </a>
+</td>
+</tr>
+
+
+<!-- FOOTER -->
+<tr>
+<td style="
+  background:#020617;
+  padding:25px;
+  text-align:center;
+  color:#94a3b8;
+  font-size:12px;
+">
+  Newsletter tổng hợp cho mục đích học tập<br>
+  Nguồn nội dung: VnExpress<br>
+  © {{ year }} News System
+</td>
+</tr>
+
+
+</table>
+<!-- END -->
+</td>
+</tr>
+</table>
+</body>
+</html>

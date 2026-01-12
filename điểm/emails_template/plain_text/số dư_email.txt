@@ -1,0 +1,133 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+</head>
+
+
+<body style="margin:0; padding:0; background:#020617;">
+<table width="100%" cellpadding="0" cellspacing="0">
+<tr>
+<td align="center" style="padding:45px 0;">
+
+
+<!-- MAIN CONTAINER -->
+<table width="720" cellpadding="0" cellspacing="0"
+style="background:#ffffff; border-radius:18px; overflow:hidden; font-family:Arial;">
+
+
+<!-- HEADER -->
+<tr>  
+<td style="
+  background:linear-gradient(135deg,#0ea5e9,#2563eb);
+  padding:35px;
+  color:white;
+">
+  <h1 style="margin:0;">🏦 THÔNG BÁO GIAO DỊCH</h1>
+  <p style="margin-top:8px;">
+    Hệ thống ngân hàng điện tử
+  </p>
+</td>
+</tr>
+
+
+<!-- CONTENT -->
+<tr>
+<td style="padding:40px; color:#020617;">
+  <h2>Kính chào {{ customer_name }},</h2>
+
+
+  <p>
+    Chúng tôi xin thông báo tài khoản của Quý khách vừa phát sinh
+    các giao dịch sau:
+  </p>
+
+
+  <!-- ACCOUNT -->
+  <p>
+    <b>Số tài khoản:</b> {{ account_number }}
+  </p>
+
+
+  <!-- TRANSACTION LIST -->
+  <table width="100%" style="margin:25px 0; border-collapse:collapse;">
+    <tr style="background:#f1f5f9;">
+      <th style="padding:12px; border:1px solid #e5e7eb;">Loại GD</th>
+      <th style="padding:12px; border:1px solid #e5e7eb;">Số tiền</th>
+      <th style="padding:12px; border:1px solid #e5e7eb;">Số dư</th>
+      <th style="padding:12px; border:1px solid #e5e7eb;">Thời gian</th>
+      <th style="padding:12px; border:1px solid #e5e7eb;">Mã GD</th>
+      <th style="padding:12px; border:1px solid #e5e7eb;">Nội dung</th>
+    </tr>
+
+
+    {% for tx in transactions %}
+    <tr>
+      <td style="padding:12px; border:1px solid #e5e7eb;">
+        {{ tx.transaction_type }}
+      </td>
+      <td style="
+        padding:12px;
+        border:1px solid #e5e7eb;
+        color:{% if '-' in tx.amount %}#dc2626{% else %}#16a34a{% endif %};
+        font-weight:bold;
+      ">
+        {{ tx.amount }}
+      </td>
+      <td style="padding:12px; border:1px solid #e5e7eb;">
+        {{ tx.balance }}
+      </td>
+      <td style="padding:12px; border:1px solid #e5e7eb;">
+        {{ tx.transaction_time }}
+      </td>
+      <td style="padding:12px; border:1px solid #e5e7eb;">
+        {{ tx.transaction_id }}
+      </td>
+      <td style="padding:12px; border:1px solid #e5e7eb;">
+        {{ tx.description }}
+      </td>
+    </tr>
+    {% endfor %}
+  </table>
+
+
+  <!-- SECURITY -->
+  <div style="
+    padding:20px;
+    background:#fff7ed;
+    border-left:6px solid #f97316;
+  ">
+    🔒 <b>Lưu ý bảo mật:</b><br>
+    {{ security_note }}
+  </div>
+
+
+</td>
+</tr>
+
+
+<!-- FOOTER -->
+<tr>
+<td style="
+  background:#ffffff;
+  padding:25px;
+  text-align:center;
+  color:#94a3b8;
+  font-size:12px;
+">
+  Email được gửi tự động từ hệ thống ngân hàng<br>
+  Mọi thắc mắc vui lòng liên hệ {{ support_email }}<br>
+  © {{ year }} Digital Banking System
+</td>
+</tr>
+
+
+</table>
+<!-- END -->
+</td>
+</tr>
+</table>
+</body>
+</html>
+

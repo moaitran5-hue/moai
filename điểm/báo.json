@@ -1,0 +1,30 @@
+[
+  {
+    "email": "tranuy0611@gmail",
+    "date": "13/12/2025",
+    "category": "Báo mới",
+    "year": "2025",
+    "top_news": {
+      "title": "Ông Hun Sen khuyến cáo đình chỉ mọi hoạt động qua lại biên giới với Thái Lan",
+      "summary": "Ông Hun Sen đề nghị chính phủ Campuchia xem xét đình chỉ mọi hoạt động qua lại trên toàn tuyến biên giới với Thái Lan, khi căng thẳng chưa hạ nhiệt.",
+      "top_link": "https://vnexpress.net/ong-hun-sen-khuyen-cao-dinh-chi-moi-hoat-dong-qua-lai-bien-gioi-voi-thai-lan-4993445.html"
+    },
+    "news_list": [
+      {
+        "title": "Diện mạo hiện đại của nhà ga T2 Nội Bài sau mở rộng",
+        "summary": "Hà NộiSau mở rộng với mức đầu tư gần 5.000 tỷ đồng, nhà ga T2 Nội Bài được lắp hệ thống soi chiếu hiện đại, bố trí quầy ký gửi hành lý tự động, giúp hành khách rút ngắn thời gian làm thủ tục.",
+        "link": "https://vnexpress.net/dien-mao-hien-dai-cua-nha-ga-t2-noi-bai-sau-mo-rong-4992780.html"
+      },
+      {
+        "title": "Hà Nội bắt đầu vận hành Trung tâm điều khiển giao thông",
+        "summary": "Trung tâm điều khiển giao thông Hà Nội chính thức vận hành từ sáng 13/12, kiểm soát 1.837 camera AI, phục vụ giám sát, xử lý vi phạm và điều hành tín hiệu giao thông. ",
+        "link": "https://vnexpress.net/ha-noi-bat-dau-van-hanh-trung-tam-dieu-khien-giao-thong-4993384.html"
+      },
+      {
+        "title": "6 điều trông chờ ở kinh tế Trung Quốc năm 2026",
+        "summary": "Khả năng tăng trưởng 5%, duy trì xuất khẩu, thoát khủng hoảng nhà đất là những điều trông chờ ở kinh tế Trung Quốc 2026, theo ngân hàng ING. ",
+        "link": "https://vnexpress.net/6-dieu-trong-cho-o-kinh-te-trung-quoc-nam-2026-4993224.html"
+      }
+    ]
+  }
+]
